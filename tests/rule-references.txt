@@ -4113,3 +4113,15 @@ https://twitter.com/th3_protoCOL/status/1480621526764322817
 https://www.splunk.com/en_us/blog/security/inno-setup-malware-redline-stealer-campaign.html
 https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/schtasks-create
 https://gtfobins.github.io/gtfobins/nawk/#shell
+https://microsoft.github.io/Threat-Matrix-for-Kubernetes/techniques/List%20K8S%20secrets/
+https://manual.cs50.io/2/personality
+https://app.any.run/tasks/ea944b89-69d8-49c8-ac1f-5c76ad300db2
+https://x.com/NullSecurityX/status/1937444064867029179
+https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-windowsai#disableaidataanalysis
+https://github.com/c3c/ADExplorerSnapshot.py
+https://tria.ge/220422-1pw1pscfdl/
+https://research.splunk.com/endpoint/7215831c-8252-4ae3-8d43-db588e82f952
+https://sysdig.com/blog/detecting-and-mitigating-cve-2024-12084-rsync-remote-code-execution/
+https://decoded.avast.io/janvojtesek/raspberry-robins-roshtyak-a-little-lesson-in-trickery/
+https://www.fireeye.com/blog/threat-research/2020/01/saigon-mysterious-ursnif-fork.html
+https://ipurple.team/2024/07/15/sharphound-detection/
